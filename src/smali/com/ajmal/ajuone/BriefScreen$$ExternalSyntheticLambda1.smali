@@ -1,0 +1,34 @@
+.class public final synthetic Lcom/ajmal/ajuone/BriefScreen$$ExternalSyntheticLambda1;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic f$0:Lcom/ajmal/ajuone/BriefScreen;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/ajmal/ajuone/BriefScreen;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/ajmal/ajuone/BriefScreen$$ExternalSyntheticLambda1;->f$0:Lcom/ajmal/ajuone/BriefScreen;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/ajmal/ajuone/BriefScreen$$ExternalSyntheticLambda1;->f$0:Lcom/ajmal/ajuone/BriefScreen;
+
+    invoke-virtual {v0}, Lcom/ajmal/ajuone/BriefScreen;->lambda$build$0$com-ajmal-ajuone-BriefScreen()V
+
+    return-void
+.end method
